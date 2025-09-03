@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎓 Course Reviews IITK
 
 A comprehensive course and professor rating platform specifically designed for IIT Kanpur students. Built with modern web technologies and secure authentication.
@@ -312,4 +311,3 @@ For support and questions:
 =======
 # Course-Reviews-IITK
 This is a web app created to enable students at IIT Kanpur to give rating to courses and professors
->>>>>>> fca44490d6af05900f0f07b7538e298f9e5a2ca1
